@@ -1,12 +1,9 @@
-# PraisonAI
-
-**AI agents that run on your own computers, even fully offline.**
+PraisonAI
+AI agents that run on your own computers, even fully offline.
 
 A multi-agent AI framework with Python, TypeScript, and Rust SDKs — built for production, designed to stay lightweight.
 
----
-
-## What's inside
+What's inside
 
 | Package | Install | Purpose |
 |---------|---------|---------|
@@ -23,10 +20,9 @@ A multi-agent AI framework with Python, TypeScript, and Rust SDKs — built for 
 | **[praisonai (Rust)](src/praisonai-rust/)** | `cargo add praisonai` | Rust SDK — zero-cost, async-first |
 
 ---
+ Quick start
 
-## Quick start
-
-### Python
+Python
 
 ```bash
 pip install praisonaiagents
@@ -125,8 +121,6 @@ team.start()
 ---
 
 ## Supported models
-
-Pass any `provider/model` string — routing is handled via [litellm](https://github.com/BerriAI/litellm).
 
 | Provider | Example |
 |----------|---------|
@@ -273,14 +267,4 @@ cd src/praisonai-rust
 cargo test --workspace
 ```
 
-See each package's `AGENTS.md` for detailed contribution guidelines.
-
----
-
-## Links
-
-- **Docs:** [praison.ai/docs](https://praison.ai/docs)
-- **Issues:** [github.com/MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI/issues)
-- **npm mirror:** [github.com/MervinPraison/praisonai-js](https://github.com/MervinPraison/praisonai-js)
-- **Tools:** [github.com/MervinPraison/PraisonAI-Tools](https://github.com/MervinPraison/PraisonAI-Tools)
-- **Plugins:** [github.com/MervinPraison/PraisonAI-Plugins](https://github.com/MervinPraison/PraisonAI-Plugins)
+See each package's `AGENTS.md` for detailed contribution guidelines. 
